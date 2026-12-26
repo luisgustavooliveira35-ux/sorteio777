@@ -18,13 +18,13 @@ small{opacity:.75}
 <main>
 <h1>Sorteio de um iPhone 15 Pro Max</h1>
 <p>Participação grátis. Siga <b>@_Sorteios.777</b> e inscreva-se.</p>
-<!-- Troque SEU_CODIGO pelo código do seu formulário no formspree.io -->
-<form action="https://formspree.io/f/SEU_CODIGO" method="POST">
+<form name="inscricoes" method="POST" data-netlify="true" action="/inscricao-confirmada/">
+<input type="hidden" name="form-name" value="inscricoes">
 <input name="nome" placeholder="Nome completo" autocomplete="name" required>
 <input name="email" type="email" placeholder="Seu Gmail" autocomplete="email" required>
 <input name="cpf" placeholder="CPF (só números)" inputmode="numeric" pattern="\d{11}" maxlength="11" required>
-<label><input type="checkbox" required> Autorizo o uso do meu nome, e-mail e CPF somente para identificar participantes deste sorteio (LGPD). Posso pedir a exclusão pelo contato abaixo.</label>
-<button>Participar</button>
+<label><input type="checkbox" name="consentimento" value="sim" required> Autorizo o uso do meu nome, e-mail e CPF somente para identificar participantes deste sorteio (LGPD). Posso pedir a exclusão pelo contato abaixo.</label>
+<button type="submit">Participar</button>
 </form>
 <p><small>Responsável: [NOME DA EMPRESA], CNPJ [NÚMERO]<br>Certificado de autorização SPA/MF: [NÚMERO]<br>Regulamento: [LINK] · Contato: [E-MAIL]</small></p>
 <small>Nunca pedimos senha, código de verificação ou pagamento.</small>
